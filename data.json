@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-03T09:11:39Z",
+ "generated": "2026-12-04T16:05:24Z",
  "repos": {
   "hpjansson/chafa": {
-   "stars": 5435,
+   "stars": 5441,
    "pushed": "2026-11-15T15:16:46Z"
   },
   "dankamongmen/notcurses": {
@@ -23,14 +23,14 @@
   },
   "stefanhaustein/TerminalImageViewer": {
    "stars": 1688,
-   "pushed": "2026-11-03T04:07:15Z"
+   "pushed": "2026-12-03T22:22:24Z"
   },
   "TheZoraiz/ascii-image-converter": {
    "stars": 3593,
    "pushed": "2024-04-14T19:34:21Z"
   },
   "jstkdng/ueberzugpp": {
-   "stars": 1333,
+   "stars": 1332,
    "pushed": "2026-11-05T02:50:52Z"
   },
   "cacalabs/libcaca": {
@@ -38,11 +38,11 @@
    "pushed": "2026-08-14T16:01:19Z"
   },
   "vadimdemedes/ink": {
-   "stars": 40353,
+   "stars": 40357,
    "pushed": "2026-11-24T05:57:31Z"
   },
   "xtermjs/xterm.js": {
-   "stars": 21401,
+   "stars": 21403,
    "pushed": "2026-11-27T15:45:46Z"
   },
   "chjj/blessed": {
@@ -50,7 +50,7 @@
    "pushed": "2024-03-22T10:02:56Z"
   },
   "cronvel/terminal-kit": {
-   "stars": 3382,
+   "stars": 3383,
    "pushed": "2026-07-19T15:51:18Z"
   },
   "sindresorhus/terminal-image": {
@@ -58,16 +58,16 @@
    "pushed": "2026-07-09T10:04:34Z"
   },
   "patorjk/figlet.js": {
-   "stars": 3049,
+   "stars": 3050,
    "pushed": "2026-11-27T16:13:39Z"
   },
   "bokub/gradient-string": {
-   "stars": 1200,
+   "stars": 1199,
    "pushed": "2024-10-12T08:36:03Z"
   },
   "dominikwilkowski/cfonts": {
-   "stars": 1910,
-   "pushed": "2026-11-21T22:04:23Z"
+   "stars": 1912,
+   "pushed": "2026-12-04T12:59:34Z"
   },
   "madbence/node-drawille": {
    "stars": 1032,
@@ -78,88 +78,88 @@
    "pushed": "2026-11-11T23:32:15Z"
   },
   "charmbracelet/bubbletea": {
-   "stars": 45988,
-   "pushed": "2026-12-02T07:58:15Z"
+   "stars": 46029,
+   "pushed": "2026-12-04T15:54:29Z"
   },
   "charmbracelet/lipgloss": {
-   "stars": 12129,
+   "stars": 12140,
    "pushed": "2026-12-02T00:02:14Z"
   },
   "ratatui/ratatui": {
-   "stars": 23501,
+   "stars": 23513,
    "pushed": "2026-11-30T18:14:40Z"
   },
   "Textualize/rich": {
-   "stars": 57996,
+   "stars": 58019,
    "pushed": "2026-11-13T17:46:06Z"
   },
   "Textualize/textual": {
-   "stars": 37820,
+   "stars": 37838,
    "pushed": "2026-11-09T13:42:07Z"
   },
   "ohmyzsh/ohmyzsh": {
-   "stars": 191099,
-   "pushed": "2026-12-02T18:30:08Z"
+   "stars": 191142,
+   "pushed": "2026-12-04T11:58:37Z"
   },
   "romkatv/powerlevel10k": {
-   "stars": 55420,
+   "stars": 55426,
    "pushed": "2026-11-19T07:08:12Z"
   },
   "starship/starship": {
-   "stars": 61115,
+   "stars": 61173,
    "pushed": "2026-11-30T19:09:18Z"
   },
   "alacritty/alacritty": {
-   "stars": 66455,
+   "stars": 66494,
    "pushed": "2026-12-03T00:40:46Z"
   },
   "ghostty-org/ghostty": {
-   "stars": 64763,
-   "pushed": "2026-12-03T03:01:41Z"
+   "stars": 64851,
+   "pushed": "2026-12-04T14:08:14Z"
   },
   "kovidgoyal/kitty": {
-   "stars": 35966,
-   "pushed": "2026-12-03T08:14:28Z"
+   "stars": 36002,
+   "pushed": "2026-12-04T13:36:31Z"
   },
   "wezterm/wezterm": {
-   "stars": 29788,
-   "pushed": "2026-12-03T02:01:44Z"
+   "stars": 29804,
+   "pushed": "2026-12-04T06:47:08Z"
   },
   "warpdotdev/warp": {
-   "stars": 66209,
-   "pushed": "2026-12-03T03:44:50Z"
+   "stars": 66213,
+   "pushed": "2026-12-04T08:03:07Z"
   }
  },
  "npm": {
   "ink": {
-   "downloads": 42018219
+   "downloads": 42355205
   },
   "@xterm/xterm": {
-   "downloads": 42118917
+   "downloads": 42926029
   },
   "blessed": {
-   "downloads": 5928408
+   "downloads": 6020050
   },
   "terminal-kit": {
-   "downloads": 1141222
+   "downloads": 1193249
   },
   "terminal-image": {
-   "downloads": 487041
+   "downloads": 489461
   },
   "figlet": {
-   "downloads": 12466989
+   "downloads": 12483980
   },
   "gradient-string": {
-   "downloads": 8925693
+   "downloads": 8865994
   },
   "cfonts": {
-   "downloads": 1253302
+   "downloads": 1185789
   },
   "drawille": {
-   "downloads": 14931
+   "downloads": 15828
   },
   "sixel": {
-   "downloads": 142363
+   "downloads": 144383
   }
  }
 }
