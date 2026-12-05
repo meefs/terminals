@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-04T16:05:24Z",
+ "generated": "2026-12-05T16:27:13Z",
  "repos": {
   "hpjansson/chafa": {
-   "stars": 5441,
+   "stars": 5446,
    "pushed": "2026-11-15T15:16:46Z"
   },
   "dankamongmen/notcurses": {
-   "stars": 4791,
-   "pushed": "2026-11-28T18:02:33Z"
+   "stars": 4790,
+   "pushed": "2026-12-05T07:12:12Z"
   },
   "hzeller/timg": {
    "stars": 2813,
    "pushed": "2026-08-05T11:13:52Z"
   },
   "atanunq/viu": {
-   "stars": 3319,
+   "stars": 3320,
    "pushed": "2025-12-15T10:20:59Z"
   },
   "posva/catimg": {
@@ -26,11 +26,11 @@
    "pushed": "2026-12-03T22:22:24Z"
   },
   "TheZoraiz/ascii-image-converter": {
-   "stars": 3593,
+   "stars": 3595,
    "pushed": "2024-04-14T19:34:21Z"
   },
   "jstkdng/ueberzugpp": {
-   "stars": 1332,
+   "stars": 1334,
    "pushed": "2026-11-05T02:50:52Z"
   },
   "cacalabs/libcaca": {
@@ -38,11 +38,11 @@
    "pushed": "2026-08-14T16:01:19Z"
   },
   "vadimdemedes/ink": {
-   "stars": 40357,
+   "stars": 40359,
    "pushed": "2026-11-24T05:57:31Z"
   },
   "xtermjs/xterm.js": {
-   "stars": 21403,
+   "stars": 21405,
    "pushed": "2026-11-27T15:45:46Z"
   },
   "chjj/blessed": {
@@ -67,7 +67,7 @@
   },
   "dominikwilkowski/cfonts": {
    "stars": 1912,
-   "pushed": "2026-12-04T12:59:34Z"
+   "pushed": "2026-12-04T18:00:56Z"
   },
   "madbence/node-drawille": {
    "stars": 1032,
@@ -78,88 +78,88 @@
    "pushed": "2026-11-11T23:32:15Z"
   },
   "charmbracelet/bubbletea": {
-   "stars": 46029,
+   "stars": 46045,
    "pushed": "2026-12-04T15:54:29Z"
   },
   "charmbracelet/lipgloss": {
-   "stars": 12140,
+   "stars": 12161,
    "pushed": "2026-12-02T00:02:14Z"
   },
   "ratatui/ratatui": {
-   "stars": 23513,
+   "stars": 23518,
    "pushed": "2026-11-30T18:14:40Z"
   },
   "Textualize/rich": {
-   "stars": 58019,
+   "stars": 58031,
    "pushed": "2026-11-13T17:46:06Z"
   },
   "Textualize/textual": {
-   "stars": 37838,
+   "stars": 37851,
    "pushed": "2026-11-09T13:42:07Z"
   },
   "ohmyzsh/ohmyzsh": {
-   "stars": 191142,
-   "pushed": "2026-12-04T11:58:37Z"
+   "stars": 191143,
+   "pushed": "2026-12-04T20:28:46Z"
   },
   "romkatv/powerlevel10k": {
-   "stars": 55426,
+   "stars": 55434,
    "pushed": "2026-11-19T07:08:12Z"
   },
   "starship/starship": {
-   "stars": 61173,
-   "pushed": "2026-11-30T19:09:18Z"
+   "stars": 61194,
+   "pushed": "2026-12-05T15:54:14Z"
   },
   "alacritty/alacritty": {
-   "stars": 66494,
+   "stars": 66499,
    "pushed": "2026-12-03T00:40:46Z"
   },
   "ghostty-org/ghostty": {
-   "stars": 64851,
-   "pushed": "2026-12-04T14:08:14Z"
+   "stars": 64897,
+   "pushed": "2026-12-05T15:30:58Z"
   },
   "kovidgoyal/kitty": {
-   "stars": 36002,
-   "pushed": "2026-12-04T13:36:31Z"
+   "stars": 36020,
+   "pushed": "2026-12-05T12:46:03Z"
   },
   "wezterm/wezterm": {
-   "stars": 29804,
+   "stars": 29814,
    "pushed": "2026-12-04T06:47:08Z"
   },
   "warpdotdev/warp": {
-   "stars": 66213,
-   "pushed": "2026-12-04T08:03:07Z"
+   "stars": 66216,
+   "pushed": "2026-12-05T02:26:58Z"
   }
  },
  "npm": {
   "ink": {
-   "downloads": 42355205
+   "downloads": 42320514
   },
   "@xterm/xterm": {
-   "downloads": 42926029
+   "downloads": 43112017
   },
   "blessed": {
-   "downloads": 6020050
+   "downloads": 6066314
   },
   "terminal-kit": {
-   "downloads": 1193249
+   "downloads": 1218434
   },
   "terminal-image": {
-   "downloads": 489461
+   "downloads": 483667
   },
   "figlet": {
-   "downloads": 12483980
+   "downloads": 12432127
   },
   "gradient-string": {
-   "downloads": 8865994
+   "downloads": 8785653
   },
   "cfonts": {
-   "downloads": 1185789
+   "downloads": 1154840
   },
   "drawille": {
-   "downloads": 15828
+   "downloads": 15816
   },
   "sixel": {
-   "downloads": 144383
+   "downloads": 144192
   }
  }
 }
