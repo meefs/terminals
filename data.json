@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:06:32Z",
+ "generated": "2026-12-17T14:28:29Z",
  "repos": {
   "hpjansson/chafa": {
    "stars": 5472,
@@ -10,12 +10,12 @@
    "pushed": "2026-12-15T01:30:29Z"
   },
   "hzeller/timg": {
-   "stars": 2825,
+   "stars": 2824,
    "pushed": "2026-08-05T11:13:52Z"
   },
   "atanunq/viu": {
    "stars": 3325,
-   "pushed": "2026-12-16T12:21:15Z"
+   "pushed": "2026-12-17T14:04:03Z"
   },
   "posva/catimg": {
    "stars": 1591,
@@ -26,7 +26,7 @@
    "pushed": "2026-12-03T22:22:24Z"
   },
   "TheZoraiz/ascii-image-converter": {
-   "stars": 3605,
+   "stars": 3606,
    "pushed": "2024-04-14T19:34:21Z"
   },
   "jstkdng/ueberzugpp": {
@@ -38,35 +38,35 @@
    "pushed": "2026-08-14T16:01:19Z"
   },
   "vadimdemedes/ink": {
-   "stars": 40398,
+   "stars": 40400,
    "pushed": "2026-11-24T05:57:31Z"
   },
   "xtermjs/xterm.js": {
-   "stars": 21443,
+   "stars": 21445,
    "pushed": "2026-12-07T20:45:06Z"
   },
   "chjj/blessed": {
-   "stars": 11886,
+   "stars": 11884,
    "pushed": "2024-03-22T10:02:56Z"
   },
   "cronvel/terminal-kit": {
-   "stars": 3383,
+   "stars": 3382,
    "pushed": "2026-07-19T15:51:18Z"
   },
   "sindresorhus/terminal-image": {
-   "stars": 1133,
+   "stars": 1132,
    "pushed": "2026-07-09T10:04:34Z"
   },
   "patorjk/figlet.js": {
    "stars": 3054,
-   "pushed": "2026-12-10T03:52:53Z"
+   "pushed": "2026-12-17T02:15:01Z"
   },
   "bokub/gradient-string": {
    "stars": 1199,
    "pushed": "2024-10-12T08:36:03Z"
   },
   "dominikwilkowski/cfonts": {
-   "stars": 1911,
+   "stars": 1910,
    "pushed": "2026-12-12T06:26:53Z"
   },
   "madbence/node-drawille": {
@@ -78,88 +78,88 @@
    "pushed": "2026-12-08T06:30:27Z"
   },
   "charmbracelet/bubbletea": {
-   "stars": 46105,
+   "stars": 46109,
    "pushed": "2026-12-16T08:28:10Z"
   },
   "charmbracelet/lipgloss": {
-   "stars": 12157,
-   "pushed": "2026-12-02T00:02:14Z"
+   "stars": 12158,
+   "pushed": "2026-12-17T11:06:10Z"
   },
   "ratatui/ratatui": {
-   "stars": 23608,
-   "pushed": "2026-12-16T06:29:42Z"
+   "stars": 23615,
+   "pushed": "2026-12-16T23:33:33Z"
   },
   "Textualize/rich": {
-   "stars": 58071,
+   "stars": 58073,
    "pushed": "2026-12-14T10:37:02Z"
   },
   "Textualize/textual": {
-   "stars": 37918,
+   "stars": 37923,
    "pushed": "2026-12-14T10:37:47Z"
   },
   "ohmyzsh/ohmyzsh": {
-   "stars": 191250,
-   "pushed": "2026-12-16T10:42:43Z"
+   "stars": 191294,
+   "pushed": "2026-12-16T20:10:07Z"
   },
   "romkatv/powerlevel10k": {
-   "stars": 55461,
+   "stars": 55460,
    "pushed": "2026-12-09T07:13:22Z"
   },
   "starship/starship": {
-   "stars": 61189,
-   "pushed": "2026-12-16T17:13:59Z"
+   "stars": 61188,
+   "pushed": "2026-12-17T00:16:01Z"
   },
   "alacritty/alacritty": {
-   "stars": 66487,
+   "stars": 66488,
    "pushed": "2026-12-10T19:02:47Z"
   },
   "ghostty-org/ghostty": {
-   "stars": 65220,
-   "pushed": "2026-12-16T17:10:07Z"
+   "stars": 65248,
+   "pushed": "2026-12-17T04:47:47Z"
   },
   "kovidgoyal/kitty": {
-   "stars": 36104,
-   "pushed": "2026-12-16T07:37:20Z"
+   "stars": 36120,
+   "pushed": "2026-12-17T13:45:00Z"
   },
   "wezterm/wezterm": {
-   "stars": 29893,
+   "stars": 29910,
    "pushed": "2026-12-15T13:51:25Z"
   },
   "warpdotdev/warp": {
-   "stars": 66337,
-   "pushed": "2026-12-16T15:54:39Z"
+   "stars": 66345,
+   "pushed": "2026-12-16T23:43:47Z"
   }
  },
  "npm": {
   "ink": {
-   "downloads": 43694427
+   "downloads": 43862010
   },
   "@xterm/xterm": {
-   "downloads": 46246650
+   "downloads": 46584438
   },
   "blessed": {
-   "downloads": 6542811
+   "downloads": 6524845
   },
   "terminal-kit": {
-   "downloads": 1539261
+   "downloads": 1559544
   },
   "terminal-image": {
-   "downloads": 520826
+   "downloads": 524141
   },
   "figlet": {
-   "downloads": 12435460
+   "downloads": 12463683
   },
   "gradient-string": {
-   "downloads": 8532951
+   "downloads": 8506895
   },
   "cfonts": {
-   "downloads": 1144503
+   "downloads": 1157705
   },
   "drawille": {
-   "downloads": 13504
+   "downloads": 12955
   },
   "sixel": {
-   "downloads": 144252
+   "downloads": 143337
   }
  }
 }
